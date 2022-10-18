@@ -1,0 +1,6 @@
+Welcome to the repoPruebaTICs2-Leticia wiki!
+
+"Página oficial de Honda Rebel CMX 500":https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi9k_yzqOr6AhVxgv0HHYJ2D4EQFnoECA4QAQ&url=https%3A%2F%2Fwww.honda.es%2Fmotorcycles%2Frange%2Fstreet%2Fcmx500-rebel%2Foverview.html&usg=AOvVaw2_iSysFUQMdHZ9ZC4RfExQ
+
+Insertamos una imagen
+!https://s3.eu-west-1.amazonaws.com/cdn.motorbikemag.es/wp-content/uploads/2016/11/Honda-Rebel-500-2017-001.jpg(Foto de la moto)!
